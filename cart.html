@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سبد خرید | Dastmal Online</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Persian Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="cart-header">
+
+        <div class="cart-header-inner">
+
+            <a href="index.html" class="cart-logo">
+                Dastmal <span>Online</span>
+            </a>
+
+            <div class="cart-header-title">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>سبد خرید</span>
+
+                <span class="cart-header-count" id="cartCount">
+                    0
+                </span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="cart-page">
+
+
+        <!-- PAGE HEADING -->
+
+        <div class="cart-heading">
+
+            <div>
+
+                <h1>سبد خرید شما</h1>
+
+                <p>
+                    محصولات انتخاب‌شده شما در این قسمت قرار دارند.
+                </p>
+
+            </div>
+
+
+            <a href="product.html" class="back-to-store">
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+                بازگشت به فروشگاه
+
+            </a>
+
+        </div>
+
+
+        <!-- ================= EMPTY CART ================= -->
+
+        <section class="cart-empty" id="emptyCart" hidden>
+
+            <div class="empty-visual">
+
+                <div class="empty-circle">
+                    <span>🛒</span>
+                </div>
+
+                <span class="empty-small-circle"></span>
+
+            </div>
+
+
+            <div class="empty-content">
+
+                <span class="empty-label">
+                    YOUR CART IS EMPTY
+                </span>
+
+                <h2>سبد خرید شما خالی است!</h2>
+
+                <p>
+                    هنوز محصولی به سبد خرید خود اضافه نکرده‌اید.
+                    می‌توانید محصولات فروشگاه را مشاهده کنید و
+                    کالای موردنظر خود را انتخاب کنید.
+                </p>
+
+                <a href="product.html" class="empty-shop-button">
+
+                    مشاهده محصولات
+
+                    <span class="button-arrow">←</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CART CONTENT ================= -->
+
+        <section class="cart-layout" id="cartContent" hidden>
+
+
+            <!-- PRODUCTS SECTION -->
+
+            <div class="cart-products-section">
+
+
+                <!-- PRODUCTS HEADING -->
+
+                <div class="products-heading">
+
+                    <div>
+
+                        <span class="heading-overline">
+                            YOUR PRODUCTS
+                        </span>
+
+                        <h2>محصولات سبد خرید</h2>
+
+                        <p>
+                            محصولات انتخاب‌شده برای سفارش شما
+                        </p>
+
+                    </div>
+
+
+                    <div class="products-heading-icon">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCTS LIST -->
+
+                <div class="cart-items">
+
+                    <div id="cartItems">
+
+                        <!-- Products are displayed by cart.js -->
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTINUE SHOPPING -->
+
+                <a href="product.html" class="continue-shopping">
+
+                    <span class="continue-arrow">
+                        ←
+                    </span>
+
+                    ادامه خرید از فروشگاه
+
+                </a>
+
+
+                <!-- TRUST SECTION -->
+
+                <div class="cart-trust">
+
+
+                    <div class="trust-item">
+
+                        <div class="trust-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+
+                        <div>
+
+                            <strong>خرید مطمئن</strong>
+
+                            <small>
+                                تجربه خرید آسان
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="trust-item">
+
+                        <div class="trust-icon">
+                            <i class="fa-solid fa-box"></i>
+                        </div>
+
+                        <div>
+
+                            <strong>بسته‌بندی مناسب</strong>
+
+                            <small>
+                                آماده‌سازی سفارش
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="trust-item">
+
+                        <div class="trust-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+
+                        <div>
+
+                            <strong>پشتیبانی</strong>
+
+                            <small>
+                                پاسخ‌گویی به مشتریان
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= SUMMARY ================= -->
+
+            <aside class="cart-summary">
+
+
+                <!-- SUMMARY HEADING -->
+
+                <div class="summary-top">
+
+                    <div class="summary-heading-icon">
+                        <i class="fa-solid fa-receipt"></i>
+                    </div>
+
+                    <div>
+
+                        <span class="summary-overline">
+                            ORDER SUMMARY
+                        </span>
+
+                        <h2>خلاصه سفارش</h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <!-- PRODUCT QUANTITY -->
+
+                <div class="summary-row">
+
+                    <span>تعداد محصولات</span>
+
+                    <strong id="totalQuantity">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <!-- SUBTOTAL -->
+
+                <div class="summary-row">
+
+                    <span>جمع مبلغ محصولات</span>
+
+                    <strong id="subtotal">
+                        ۰ تومان
+                    </strong>
+
+                </div>
+
+
+                <!-- SHIPPING -->
+
+                <div class="summary-row">
+
+                    <span>هزینه ارسال</span>
+
+                    <strong class="shipping-pending">
+                        محاسبه در مرحله بعد
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <!-- GRAND TOTAL -->
+
+                <div class="summary-total">
+
+                    <div>
+
+                        <span>مبلغ قابل پرداخت</span>
+
+                        <small>
+                            مجموع سفارش شما
+                        </small>
+
+                    </div>
+
+                    <strong id="grandTotal">
+                        ۰ تومان
+                    </strong>
+
+                </div>
+
+
+                <!-- CHECKOUT -->
+
+                <a href="checkout.html" class="checkout-button">
+
+                    <span>
+                        ادامه فرایند خرید
+                    </span>
+
+                    <span class="checkout-arrow">
+                        ←
+                    </span>
+
+                </a>
+
+
+                <p class="checkout-caption">
+                    مبلغ نهایی سفارش در مرحله بعد قابل بررسی است.
+                </p>
+
+
+                <!-- SUMMARY FOOTER -->
+
+                <div class="summary-footer">
+
+                    <span class="summary-footer-icon">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+
+                    <p>
+                        اطلاعات محصولات و تعداد آن‌ها را
+                        پیش از ادامه خرید بررسی کنید.
+                    </p>
+
+                </div>
+
+
+            </aside>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="details-footer">
+
+        <div class="footer-content">
+
+            <p>
+                © تمامی حقوق برای Dastmal Online محفوظ است.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/js/cart.js"></script>
+
+</body>
+</html>

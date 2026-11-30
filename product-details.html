@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>جزئیات محصول | Dastmal Online</title>
+
+    <link
+        rel="stylesheet"
+        href="css/css/details.css"
+    >
+
+</head>
+
+
+<body class="details-page">
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="details-header">
+
+    <div class="details-header-inner">
+
+        <a
+            href="index.html"
+            class="details-logo"
+        >
+            <span>Dastmal</span> Online
+        </a>
+
+
+        <nav class="details-nav">
+
+            <a href="index.html">
+                خانه
+            </a>
+
+            <a
+                href="product.html"
+                class="active"
+            >
+                فروشگاه
+            </a>
+
+            <a href="product.html">
+                محصولات
+            </a>
+
+            <a href="#specifications">
+                مشخصات
+            </a>
+
+        </nav>
+
+
+        <a
+            href="cart.html"
+            class="details-cart"
+        >
+
+            <span class="cart-symbol">
+                🛒
+            </span>
+
+            <span>
+                سبد خرید
+            </span>
+
+            <b id="cartCount">
+                0
+            </b>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     MAIN
+===================================================== -->
+
+<main class="details-main">
+
+
+    <!-- =================================================
+         BREADCRUMB
+    ================================================== -->
+
+    <div class="details-breadcrumb">
+
+        <a href="index.html">
+            خانه
+        </a>
+
+        <span>‹</span>
+
+        <a href="product.html">
+            محصولات
+        </a>
+
+        <span>‹</span>
+
+        <strong id="breadcrumbProduct">
+            جزئیات محصول
+        </strong>
+
+    </div>
+
+
+
+    <!-- =================================================
+         PRODUCT HERO
+    ================================================== -->
+
+    <section class="product-hero">
+
+
+        <!-- =============================================
+             PRODUCT IMAGE
+        ============================================== -->
+
+        <div class="hero-gallery">
+
+            <div class="gallery-badge">
+                انتخاب ویژه
+            </div>
+
+
+            <div class="image-stage">
+
+                <div class="stage-glow"></div>
+
+
+                <img
+                    id="productImage"
+                    src=""
+                    alt="تصویر محصول"
+                >
+
+
+                <div class="image-quality">
+
+                    <span>
+                        ✓
+                    </span>
+
+                    تصویر محصول
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-under">
+
+
+                <div class="mini-feature">
+
+                    <span>
+                        ✦
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            کیفیت مطمئن
+                        </strong>
+
+                        <small>
+                            انتخاب با خیال راحت
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="mini-feature">
+
+                    <span>
+                        ↗
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            خرید آسان
+                        </strong>
+
+                        <small>
+                            سریع و ساده
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =============================================
+             PRODUCT INFORMATION
+        ============================================== -->
+
+        <div class="product-information">
+
+
+            <!-- -----------------------------------------
+                 TOP LINE
+            ------------------------------------------ -->
+
+            <div class="product-topline">
+
+                <span class="product-label">
+                    Dastmal Online • پیشنهاد ویژه
+                </span>
+
+
+                <span class="stock-pill">
+
+                    <i></i>
+
+                    <span id="stockText">
+                        موجود در انبار
+                    </span>
+
+                </span>
+
+            </div>
+
+
+
+            <!-- -----------------------------------------
+                 PRODUCT NAME
+            ------------------------------------------ -->
+
+            <h1 id="productName">
+                در حال بارگذاری...
+            </h1>
+
+
+
+            <!-- -----------------------------------------
+                 RATING
+            ------------------------------------------ -->
+
+            <div class="product-rating-row">
+
+
+                <div
+                    class="rating-stars"
+                    id="ratingStars"
+                    aria-label="امتیاز محصول"
+                >
+                    ★★★★★
+                </div>
+
+
+                <strong id="ratingValue">
+                    -
+                </strong>
+
+
+                <span>
+                    امتیاز مشتریان
+                </span>
+
+
+                <em>
+                    •
+                </em>
+
+
+                <span>
+                    رضایت بالا
+                </span>
+
+            </div>
+
+
+
+            <div class="product-divider"></div>
+
+
+
+            <!-- -----------------------------------------
+                 DESCRIPTION
+            ------------------------------------------ -->
+
+            <p
+                id="productDescription"
+                class="product-description"
+            ></p>
+
+
+
+            <!-- -----------------------------------------
+                 SHORT DESCRIPTION
+            ------------------------------------------ -->
+
+            <div
+                id="shortDescription"
+                class="product-short-description"
+            ></div>
+
+
+
+            <!-- -----------------------------------------
+                 PRICE
+            ------------------------------------------ -->
+
+            <div class="price-card">
+
+
+                <div>
+
+                    <span>
+                        قیمت نهایی
+                    </span>
+
+
+                    <strong id="productPrice">
+                        -
+                    </strong>
+
+                </div>
+
+
+                <div class="price-note">
+
+                    <span>
+                        تومان
+                    </span>
+
+                    <small>
+                        قیمت به‌روز
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- -----------------------------------------
+                 PURCHASE PANEL
+            ------------------------------------------ -->
+
+            <div class="purchase-panel">
+
+
+                <div class="quantity-area">
+
+                    <label for="quantity">
+                        تعداد
+                    </label>
+
+
+                    <div class="quantity-control">
+
+                        <button
+                            type="button"
+                            id="decrease"
+                            aria-label="کم کردن"
+                        >
+                            −
+                        </button>
+
+
+                        <input
+                            type="number"
+                            id="quantity"
+                            value="1"
+                            min="1"
+                            max="99"
+                            aria-label="تعداد"
+                        >
+
+
+                        <button
+                            type="button"
+                            id="increase"
+                            aria-label="زیاد کردن"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    type="button"
+                    id="addToCart"
+                    class="add-cart-button"
+                >
+
+                    <span class="cart-button-icon">
+                        🛒
+                    </span>
+
+                    <span>
+                        افزودن به سبد خرید
+                    </span>
+
+                    <span class="button-arrow">
+                        ←
+                    </span>
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- -----------------------------------------
+                 SERVICES
+            ------------------------------------------ -->
+
+            <div class="service-grid">
+
+
+                <div class="service-item">
+
+                    <span class="service-icon">
+                        ✓
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            ضمانت کیفیت
+                        </strong>
+
+                        <small>
+                            انتخاب مطمئن
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="service-item">
+
+                    <span class="service-icon">
+                        ↻
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            پشتیبانی مشتریان
+                        </strong>
+
+                        <small>
+                            همراه شما هستیم
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="service-item">
+
+                    <span class="service-icon">
+                        ⚡
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            خرید سریع
+                        </strong>
+
+                        <small>
+                            فرآیند ساده
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- -----------------------------------------
+                 PRODUCT BASIC INFO
+            ------------------------------------------ -->
+
+            <div class="product-basic-info">
+
+                <div>
+
+                    <span>
+                        دسته‌بندی
+                    </span>
+
+                    <strong id="productCategory">
+                        -
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        کد محصول
+                    </span>
+
+                    <strong id="productCode">
+                        -
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        وضعیت
+                    </span>
+
+                    <strong id="productStock">
+                        -
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         PRODUCT INFORMATION
+    ================================================== -->
+
+    <section
+        class="details-section"
+        id="specifications"
+    >
+
+
+        <div class="details-section-head">
+
+            <div>
+
+                <span class="eyebrow">
+                    PRODUCT INFORMATION
+                </span>
+
+                <h2>
+                    مشخصات محصول
+                </h2>
+
+            </div>
+
+
+            <span class="details-section-mark">
+                D
+            </span>
+
+        </div>
+
+
+
+        <!-- =============================================
+             SPECIFICATIONS
+        ============================================== -->
+
+        <div
+            class="specifications-table"
+            id="specificationsList"
+        >
+
+
+            <div class="spec-row">
+
+                <span>
+                    نام محصول
+                </span>
+
+                <strong id="specName">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="spec-row">
+
+                <span>
+                    دسته‌بندی
+                </span>
+
+                <strong id="specCategory">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="spec-row">
+
+                <span>
+                    وضعیت
+                </span>
+
+                <strong
+                    class="available-text"
+                    id="stockText"
+                >
+                    موجود
+                </strong>
+
+            </div>
+
+
+            <div class="spec-row">
+
+                <span>
+                    فروشگاه
+                </span>
+
+                <strong>
+                    Dastmal Online
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =============================================
+             FULL DESCRIPTION
+        ============================================== -->
+
+        <div class="full-description-box">
+
+            <div class="full-description-title">
+                توضیحات کامل محصول
+            </div>
+
+
+            <p id="fullDescription">
+                -
+            </p>
+
+        </div>
+
+
+
+        <!-- =============================================
+             PRODUCT FEATURES
+        ============================================== -->
+
+        <div
+            class="product-features"
+            id="productFeatures"
+        >
+
+            <div class="product-feature-item">
+
+                <span>
+                    ✓
+                </span>
+
+                <span>
+                    کیفیت مناسب محصول
+                </span>
+
+            </div>
+
+
+            <div class="product-feature-item">
+
+                <span>
+                    ✓
+                </span>
+
+                <span>
+                    مناسب استفاده روزمره
+                </span>
+
+            </div>
+
+
+            <div class="product-feature-item">
+
+                <span>
+                    ✓
+                </span>
+
+                <span>
+                    خرید آسان و مطمئن
+                </span>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =================================================
+         TRUST BANNER
+    ================================================== -->
+
+    <section class="trust-banner">
+
+
+        <div class="trust-icon">
+            ✦
+        </div>
+
+
+        <div>
+
+            <span>
+                خرید هوشمندانه
+            </span>
+
+            <h2>
+                انتخابی ساده برای یک خرید مطمئن
+            </h2>
+
+        </div>
+
+
+        <a href="product.html">
+
+            مشاهده محصولات
+
+            <span>
+                ←
+            </span>
+
+        </a>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="details-footer">
+
+
+    <div class="footer-inner">
+
+
+        <div class="footer-brand">
+
+
+            <a
+                href="index.html"
+                class="details-logo"
+            >
+                <span>Dastmal</span> Online
+            </a>
+
+
+            <p>
+                یک انتخاب هوشمندانه، یک خرید لذت‌بخش.
+                با Dastmal Online خریدی آسان و مطمئن را تجربه کنید.
+            </p>
+
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h3>
+                دسترسی سریع
+            </h3>
+
+
+            <a href="index.html">
+                صفحه اصلی
+            </a>
+
+
+            <a href="product.html">
+                فروشگاه
+            </a>
+
+
+            <a href="cart.html">
+                سبد خرید
+            </a>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h3>
+                خدمات مشتریان
+            </h3>
+
+
+            <a href="#">
+                راهنمای خرید
+            </a>
+
+
+            <a href="#">
+                شرایط بازگشت
+            </a>
+
+
+            <a href="#">
+                سؤالات متداول
+            </a>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h3>
+                ارتباط با ما
+            </h3>
+
+
+            <p>
+                پشتیبانی مشتریان
+            </p>
+
+
+            <p>
+                Dastmal Online
+            </p>
+
+
+            <p>
+                شنبه تا پنجشنبه
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+        <span>
+            © 2026 Dastmal Online
+        </span>
+
+
+        <span>
+            طراحی شده برای یک تجربه خرید بهتر
+        </span>
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- =====================================================
+     TOAST
+===================================================== -->
+
+<div
+    id="toast"
+    class="details-toast"
+    role="status"
+    aria-live="polite"
+></div>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="js/js/details.js"></script>
+
+
+</body>
+
+</html>

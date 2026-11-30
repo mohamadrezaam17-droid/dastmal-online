@@ -1,0 +1,633 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>فروشگاه محصولات | Dastmal Online</title>
+    <meta name="description" content="مشاهده و خرید انواع دستمال حوله‌ای، جعبه‌ای، رولی، اقتصادی و متالایز از Dastmal Online">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="container top-bar-content">
+        <span>خرید آسان و مطمئن از Dastmal Online</span>
+        <span>کیفیت، انتخاب و خرید مطمئن</span>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header class="main-header">
+    <div class="container">
+
+        <div class="header-content">
+
+            <a href="index.html" class="logo">
+                Dastmal
+                <span>Online</span>
+            </a>
+
+            <div class="header-search">
+                <span class="header-search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="productSearch"
+                    placeholder="جستجو در میان محصولات..."
+                    autocomplete="off"
+                    aria-label="جستجو در محصولات"
+                >
+
+                <button id="searchButton" type="button">
+                    جستجو
+                </button>
+            </div>
+
+            <div class="header-actions">
+
+                <a href="login.html" class="account-link">
+                    <span class="account-icon">♙</span>
+                    <span>ورود | ثبت‌نام</span>
+                </a>
+
+                <a href="cart.html" class="cart-link" aria-label="سبد خرید">
+
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+
+                    <span id="cartCount">0</span>
+                </a>
+
+            </div>
+
+        </div>
+
+        <nav class="navigation" id="navigation">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="product.html" class="active">فروشگاه</a>
+            <a href="product.html#categories">دسته‌بندی محصولات</a>
+            <a href="about.html">درباره ما</a>
+            <a href="contact.html">تماس با ما</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- MAIN -->
+<main>
+<div class="container">
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <a href="index.html">صفحه اصلی</a>
+        <span>/</span>
+        <span>فروشگاه محصولات</span>
+    </div>
+
+    <!-- PRODUCTS HEADING -->
+    <section class="products-intro" id="categories">
+
+        <div>
+            <span class="intro-small">PRODUCT COLLECTION</span>
+            <h2>دسته‌بندی محصولات</h2>
+            <p>محصول مورد نظرت را از میان دسته‌بندی‌های زیر انتخاب کن.</p>
+        </div>
+
+        <div class="product-count">
+            <strong>۲۰</strong>
+            <span>محصول موجود در لیست</span>
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORY 1: TOWEL -->
+    <section class="product-category" id="towel-products">
+
+        <div class="category-title">
+            <div class="category-heading">
+                <span class="category-indicator"></span>
+                <div>
+                    <h2>دستمال حوله‌ای</h2>
+                    <p>محصولات حوله‌ای برای مصارف مختلف</p>
+                </div>
+            </div>
+
+            <span class="category-number">01</span>
+        </div>
+
+        <div class="products-grid">
+
+            <article class="product-box" data-name="دستمال حوله ای مخزنی">
+                <div class="product-image">
+                    <img src="IMG_20260425_112959.jpg" alt="دستمال حوله ای مخزنی" loading="lazy">
+                    <span class="discount-badge">ویژه</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال حوله‌ای</span>
+                    <h3>دستمال حوله ای مخزنی</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.6</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۷,۰۰۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="2" data-name="دستمال حوله ای مخزنی" data-price="7000000" aria-label="افزودن دستمال حوله ای مخزنی به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=2" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال حوله ای ضخیم">
+                <div class="product-image">
+                    <img src="IMG_20260425_112959.jpg" alt="دستمال حوله ای ضخیم" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال حوله‌ای</span>
+                    <h3>دستمال حوله ای ضخیم</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.7</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۸۵۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="5" data-name="دستمال حوله ای ضخیم" data-price="850000" aria-label="افزودن دستمال حوله ای ضخیم به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=5" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال حوله ای آشپزخانه">
+                <div class="product-image">
+                    <img src="IMG_20260425_112959.jpg" alt="دستمال حوله ای آشپزخانه" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال حوله‌ای</span>
+                    <h3>دستمال حوله ای آشپزخانه</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.5</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۶۹۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="6" data-name="دستمال حوله ای آشپزخانه" data-price="690000" aria-label="افزودن دستمال حوله ای آشپزخانه به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=6" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال حوله ای چند منظوره">
+                <div class="product-image">
+                    <img src="IMG_20260425_112959.jpg" alt="دستمال حوله ای چند منظوره" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال حوله‌ای</span>
+                    <h3>دستمال حوله ای چند منظوره</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۹۲۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="7" data-name="دستمال حوله ای چند منظوره" data-price="920000" aria-label="افزودن دستمال حوله ای چند منظوره به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=7" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- CATEGORY 2: BOX -->
+    <section class="product-category" id="box-products">
+
+        <div class="category-title">
+            <div class="category-heading">
+                <span class="category-indicator"></span>
+                <div>
+                    <h2>دستمال جعبه‌ای</h2>
+                    <p>انواع دستمال جعبه‌ای با کاربردهای متنوع</p>
+                </div>
+            </div>
+
+            <span class="category-number">02</span>
+        </div>
+
+        <div class="products-grid">
+
+            <article class="product-box" data-name="دستمال جعبه ای کلاسیک">
+                <div class="product-image">
+                    <img src="IMG_20260425_112952.jpg" alt="دستمال جعبه ای کلاسیک" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال جعبه‌ای</span>
+                    <h3>دستمال جعبه ای کلاسیک</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۳۸۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="9" data-name="دستمال جعبه ای کلاسیک" data-price="380000" aria-label="افزودن دستمال جعبه ای کلاسیک به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=9" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال جعبه ای ۲۰۰ برگ">
+                <div class="product-image">
+                    <img src="IMG_20260425_112952.jpg" alt="دستمال جعبه ای ۲۰۰ برگ" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال جعبه‌ای</span>
+                    <h3>دستمال جعبه ای ۲۰۰ برگ</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.7</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۴۲۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="10" data-name="دستمال جعبه ای ۲۰۰ برگ" data-price="420000" aria-label="افزودن دستمال جعبه ای ۲۰۰ برگ به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=10" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال جعبه ای نرم">
+                <div class="product-image">
+                    <img src="IMG_20260425_112952.jpg" alt="دستمال جعبه ای نرم" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال جعبه‌ای</span>
+                    <h3>دستمال جعبه ای نرم</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.6</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۴۶۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="11" data-name="دستمال جعبه ای نرم" data-price="460000" aria-label="افزودن دستمال جعبه ای نرم به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=11" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال جعبه ای لوکس">
+                <div class="product-image">
+                    <img src="IMG_20260425_112952.jpg" alt="دستمال جعبه ای لوکس" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال جعبه‌ای</span>
+                    <h3>دستمال جعبه ای لوکس</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۵۸۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="12" data-name="دستمال جعبه ای لوکس" data-price="580000" aria-label="افزودن دستمال جعبه ای لوکس به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=12" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- CATEGORY 3: ROLL -->
+    <section class="product-category" id="roll-products">
+
+        <div class="category-title">
+            <div class="category-heading">
+                <span class="category-indicator"></span>
+                <div>
+                    <h2>دستمال رولی</h2>
+                    <p>دستمال‌های رولی برای استفاده روزمره</p>
+                </div>
+            </div>
+
+            <span class="category-number">03</span>
+        </div>
+
+        <div class="products-grid">
+
+            <article class="product-box" data-name="دستمال حوله ای رولی">
+                <div class="product-image">
+                    <img src="IMG_20260425_093631.jpg" alt="دستمال حوله ای رولی" loading="lazy">
+                    <span class="discount-badge">پرفروش</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال رولی</span>
+                    <h3>دستمال حوله ای رولی</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۳۰۰,۰۰۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="3" data-name="دستمال حوله ای رولی" data-price="300000000" aria-label="افزودن دستمال حوله ای رولی به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=3" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال رولی آشپزخانه">
+                <div class="product-image">
+                    <img src="IMG_20260425_093631.jpg" alt="دستمال رولی آشپزخانه" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال رولی</span>
+                    <h3>دستمال رولی آشپزخانه</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.7</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۷۸۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="14" data-name="دستمال رولی آشپزخانه" data-price="780000" aria-label="افزودن دستمال رولی آشپزخانه به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=14" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال رولی دو لایه">
+                <div class="product-image">
+                    <img src="IMG_20260425_093631.jpg" alt="دستمال رولی دو لایه" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال رولی</span>
+                    <h3>دستمال رولی دو لایه</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.6</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۶۵۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="15" data-name="دستمال رولی دو لایه" data-price="650000" aria-label="افزودن دستمال رولی دو لایه به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=15" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال رولی سه لایه">
+                <div class="product-image">
+                    <img src="IMG_20260425_093631.jpg" alt="دستمال رولی سه لایه" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال رولی</span>
+                    <h3>دستمال رولی سه لایه</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۹۲۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="16" data-name="دستمال رولی سه لایه" data-price="920000" aria-label="افزودن دستمال رولی سه لایه به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=16" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- CATEGORY 4: ECONOMY -->
+    <section class="product-category" id="economy-products">
+
+        <div class="category-title">
+            <div class="category-heading">
+                <span class="category-indicator"></span>
+                <div>
+                    <h2>دستمال اقتصادی</h2>
+                    <p>محصولات اقتصادی برای خرید مقرون‌به‌صرفه</p>
+                </div>
+            </div>
+
+            <span class="category-number">04</span>
+        </div>
+
+        <div class="products-grid">
+
+            <article class="product-box" data-name="دستمال اقتصادی ۵۰۰ برگ">
+                <div class="product-image">
+                    <img src="IMG_20260425_112945.jpg" alt="دستمال اقتصادی ۵۰۰ برگ" loading="lazy">
+                    <span class="discount-badge">ویژه</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال اقتصادی</span>
+                    <h3>دستمال اقتصادی ۵۰۰ برگ</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۵۱,۰۰۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="1" data-name="دستمال اقتصادی ۵۰۰ برگ" data-price="51000000" aria-label="افزودن دستمال اقتصادی ۵۰۰ برگ به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=1" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال اقتصادی ۲۰۰ برگ">
+                <div class="product-image">
+                    <img src="IMG_20260425_112945.jpg" alt="دستمال اقتصادی ۲۰۰ برگ" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال اقتصادی</span>
+                    <h3>دستمال اقتصادی ۲۰۰ برگ</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.4</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۳۲۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="18" data-name="دستمال اقتصادی ۲۰۰ برگ" data-price="320000" aria-label="افزودن دستمال اقتصادی ۲۰۰ برگ به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=18" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال اقتصادی خانواده">
+                <div class="product-image">
+                    <img src="IMG_20260425_112945.jpg" alt="دستمال اقتصادی خانواده" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال اقتصادی</span>
+                    <h3>دستمال اقتصادی خانواده</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.7</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۴۹۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="19" data-name="دستمال اقتصادی خانواده" data-price="490000" aria-label="افزودن دستمال اقتصادی خانواده به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=19" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال اقتصادی ویژه">
+                <div class="product-image">
+                    <img src="IMG_20260425_112945.jpg" alt="دستمال اقتصادی ویژه" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال اقتصادی</span>
+                    <h3>دستمال اقتصادی ویژه</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.6</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۴۳۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="20" data-name="دستمال اقتصادی ویژه" data-price="430000" aria-label="افزودن دستمال اقتصادی ویژه به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=20" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- CATEGORY 5: METALIZED -->
+    <section class="product-category" id="metalized-products">
+
+        <div class="category-title">
+            <div class="category-heading">
+                <span class="category-indicator"></span>
+                <div>
+                    <h2>دستمال متالایز</h2>
+                    <p>مدل‌های متنوع دستمال متالایز</p>
+                </div>
+            </div>
+
+            <span class="category-number">05</span>
+        </div>
+
+        <div class="products-grid">
+
+            <article class="product-box" data-name="دستمال ۳۰۰ برگ متالایز">
+                <div class="product-image">
+                    <img src="IMG_20260425_113022 (2).jpg" alt="دستمال ۳۰۰ برگ متالایز" loading="lazy">
+                    <span class="discount-badge">جدید</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال متالایز</span>
+                    <h3>دستمال ۳۰۰ برگ متالایز</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.5</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۱۰,۰۰۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="4" data-name="دستمال ۳۰۰ برگ متالایز" data-price="10000000" aria-label="افزودن دستمال ۳۰۰ برگ متالایز به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=4" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال متالایز طلایی">
+                <div class="product-image">
+                    <img src="IMG_20260425_113022 (2).jpg" alt="دستمال متالایز طلایی" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال متالایز</span>
+                    <h3>دستمال متالایز طلایی</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۶۵۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="21" data-name="دستمال متالایز طلایی" data-price="650000" aria-label="افزودن دستمال متالایز طلایی به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=21" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال متالایز نقره ای">
+                <div class="product-image">
+                    <img src="IMG_20260425_113022 (2).jpg" alt="دستمال متالایز نقره ای" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال متالایز</span>
+                    <h3>دستمال متالایز نقره ای</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.7</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۷۲۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="22" data-name="دستمال متالایز نقره ای" data-price="720000" aria-label="افزودن دستمال متالایز نقره ای به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=22" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+            <article class="product-box" data-name="دستمال متالایز ویژه">
+                <div class="product-image">
+                    <img src="IMG_20260425_113022 (2).jpg" alt="دستمال متالایز ویژه" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-category-label">دستمال متالایز</span>
+                    <h3>دستمال متالایز ویژه</h3>
+                    <div class="rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+
+                    <div class="product-buy-row">
+                        <div class="price">۸۵۰,۰۰۰ <small>تومان</small></div>
+                        <button class="add-cart" type="button" data-id="23" data-name="دستمال متالایز ویژه" data-price="850000" aria-label="افزودن دستمال متالایز ویژه به سبد خرید">+</button>
+                    </div>
+
+                    <a href="product-details.html?id=23" class="view-product">مشاهده محصول <span>←</span></a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- NO RESULTS -->
+    <div id="noResults" class="no-results">
+        <span class="no-results-icon">⌕</span>
+        <h3>محصولی پیدا نشد!</h3>
+        <p>نام محصول را بررسی کن یا عبارت دیگری را جستجو کن.</p>
+        <button type="button" id="resetSearch">نمایش همه محصولات</button>
+    </div>
+
+</div>
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div class="footer-main">
+            <a href="index.html" class="footer-logo">Dastmal <span>Online</span></a>
+            <p>خرید آسان و مطمئن انواع محصولات دستمال</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="product.html">فروشگاه</a>
+            <a href="about.html">درباره ما</a>
+            <a href="contact.html">تماس با ما</a>
+        </div>
+
+        <div class="copyright">
+            © 2026 Dastmal Online - تمامی حقوق محفوظ است.
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- TOAST -->
+<div id="toast" class="toast"></div>
+
+
+<!-- JAVASCRIPT -->
+<script src="js/product.js"></script>
+</body>
+</html>
